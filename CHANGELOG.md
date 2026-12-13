@@ -4,6 +4,9 @@
 ### Changed
 - `21-ol8` graalvm image to `25-ol8`
 
+### Removed
+- Build for `nexmo-oas-renderer`
+
 ## 2024-01-21
 ### Changed
 - `17-ol8` graalvm image to `21-ol8`
